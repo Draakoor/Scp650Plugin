@@ -1,7 +1,7 @@
 {
-  "version": "2.0.0",
+  "version": "2.1.0",
   "source_repository": "Draakoor/Scp650Plugin",
-  "gameplay_source": "https://github.com/Draakoor/technikbudde-scpsl/tree/f95ad8f/src/Scp650Plugin",
+  "gameplay_source": "https://github.com/Draakoor/technikbudde-scpsl/tree/v1.5.0/src/Scp650Plugin",
   "compatibility": {
     "scpsl": "14.2.7",
     "exiled": "9.14.2",
@@ -10,5 +10,29 @@
   },
   "asset_sources": [
     "https://github.com/Draakoor/Scp650Plugin/releases/tag/1.3"
-  ]
+  ],
+  "audio_sources": [
+    {
+      "files": [
+        "stone_shift_01.ogg",
+        "stone_shift_02.ogg"
+      ],
+      "title": "Scraping Stone Sound Effect No Copyright",
+      "author": "SOUNDS HUB",
+      "url": "https://www.youtube.com/watch?v=kNicH8lrI_k",
+      "changes": "Short excerpts, mono 48kHz, volume normalization and fades.",
+      "source_statement": "Uploader labels this sound No Copyright; no formal license is specified."
+    },
+    {
+      "files": [
+        "noticed.ogg"
+      ],
+      "title": "Horror Stinger Sound Effect",
+      "author": "Played N Faved",
+      "url": "https://www.youtube.com/watch?v=GMmSJ2hfCtA",
+      "changes": "First 3.7 seconds, mono 48kHz, volume normalization and fades.",
+      "source_statement": "Uploader offers free use with credit and states that sources include public domain and Creative Commons recordings."
+    }
+  ],
+  "feature_update": "Spatial stone movement and rediscovery sounds"
 }

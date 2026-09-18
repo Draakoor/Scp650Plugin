@@ -15,6 +15,8 @@ namespace Scp650Plugin
 {
     public class Scp650ai : MonoBehaviour
     {
+        private bool noticePending;
+        private float nextNoticeSound;
         void Start()
         {
             ChildRegister(gameObject);
@@ -90,6 +92,14 @@ namespace Scp650Plugin
             }
             if (SeeingPlayers.Count != 0)
             {
+                if (noticePending && Target != null && SeeingPlayers.Contains(Target) &&
+                    Vector3.Distance(Target.PlayerCameraReference.position, transform.position) < 5f &&
+                    Time.time >= nextNoticeSound)
+                {
+                    StatueAudio.Play(config.NoticeSound, transform.position + Vector3.up, config.NoticeVolume);
+                    noticePending = false;
+                    nextNoticeSound = Time.time + Mathf.Max(10f, config.NoticeSoundCooldown);
+                }
                 if (LookingForTarget)
                 {
                     List<ReferenceHub> targets = SeeingPlayers.Where(IsTargetable).ToList();
@@ -233,6 +243,9 @@ namespace Scp650Plugin
             float b = Vector3.Angle(normalized, Vector3.forward) * Mathf.Sign(Vector3.Dot(normalized, Vector3.right));
             this.transform.rotation = Quaternion.Euler(0f, b, 0f);
             ChangePose();
+            if (config.MovementSounds != null && config.MovementSounds.Length > 0)
+                StatueAudio.Play(config.MovementSounds[UnityEngine.Random.Range(0, config.MovementSounds.Length)], pos + Vector3.up * .4f, config.MovementVolume);
+            noticePending = true;
             TeleportTime = UnityEngine.Random.Range(config.TeleportMinCoolTime, config.TeleportMaxCoolTime);
             TargetTeleportTimer = 0f;
         }

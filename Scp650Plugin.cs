@@ -21,7 +21,7 @@ namespace Scp650Plugin
     {
         public override string Name => "Scp650Plugin";
         public override string Prefix => "scp650";
-        public override Version Version => new Version(2, 0, 0);
+        public override Version Version => new Version(2, 1, 0);
         public override Version RequiredExiledVersion => new Version(9, 14, 2);
         public override string Author => "Draakoor / original SCP-650 contributors";
         public static Scp650Plugin Instance;
@@ -43,6 +43,7 @@ namespace Scp650Plugin
             UnRegisterEvents();
             foreach (var ai in scp650s.ToArray()) if (ai != null) UnityEngine.Object.Destroy(ai.gameObject);
             scp650s.Clear();
+            StatueAudio.Stop();
             Instance = null;
             base.OnDisabled();
         }
@@ -54,6 +55,7 @@ namespace Scp650Plugin
             Schematic.SchematicSpawned += eventHandler.OnSpawn;
             Schematic.SchematicDestroyed += eventHandler.OnDespawn;
             Exiled.Events.Handlers.Server.RoundStarted += OnRoundStart;
+            Exiled.Events.Handlers.Server.RestartingRound += StatueAudio.Stop;
             Exiled.Events.Handlers.Scp173.Blinking += eventHandler.OnBlinking;
             Exiled.Events.Handlers.Player.EnteringPocketDimension += eventHandler.OnPocketed;
             Exiled.Events.Handlers.Player.Died += eventHandler.OnPlayerDead;
@@ -64,6 +66,7 @@ namespace Scp650Plugin
             Schematic.SchematicSpawned -= eventHandler.OnSpawn;
             Schematic.SchematicDestroyed -= eventHandler.OnDespawn;
             Exiled.Events.Handlers.Server.RoundStarted -= OnRoundStart;
+            Exiled.Events.Handlers.Server.RestartingRound -= StatueAudio.Stop;
             Exiled.Events.Handlers.Scp173.Blinking -= eventHandler.OnBlinking;
             Exiled.Events.Handlers.Player.EnteringPocketDimension -= eventHandler.OnPocketed;
             Exiled.Events.Handlers.Player.Died -= eventHandler.OnPlayerDead;

@@ -48,6 +48,14 @@ namespace Scp650Plugin
         public RoleTypeId[] TargetBlacklistRoles { get; set; } = new RoleTypeId[] { };
         public bool OverlapTarget { get; set; } = false;
         public int TargetingAmbient { get; set; } = -1;
+        public bool EnableSounds { get; set; } = true;
+        public string AudioDirectory { get; set; } = Path.Combine(Paths.Configs, "SCP650", "Audio");
+        public string[] MovementSounds { get; set; } = { "stone_shift_01.ogg", "stone_shift_02.ogg" };
+        public string NoticeSound { get; set; } = "noticed.ogg";
+        public float MovementVolume { get; set; } = .45f;
+        public float NoticeVolume { get; set; } = .30f;
+        public float SoundDistance { get; set; } = 12f;
+        public float NoticeSoundCooldown { get; set; } = 20f;
 
 
         //Target
