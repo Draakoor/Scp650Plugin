@@ -1,0 +1,28 @@
+is_enabled: true
+debug: false
+schematic_name: 'SCP650'
+pose_file: 'global.yml'
+maximum_spawn_number: 1
+spawnable_zone:
+- LightContainment
+- HeavyContainment
+- Entrance
+logs_itslocation: true
+observe_effectable_factions:
+- FoundationEnemy
+- FoundationStaff
+observe_effectable_blacklist_roles: []
+targetable_factions:
+- FoundationEnemy
+- FoundationStaff
+target_blacklist_roles: []
+overlap_target: false
+targeting_ambient: -1
+target_following_min_time: 50
+target_following_max_time: 120
+# If following time passes, select whether SCP-650 will follow original target until next targetable player appears. Or it will just freeze at that point and wait.
+smooth_change_target: true
+change_target_to_killer_when_target_killed: true
+teleport_min_cool_time: 5
+teleport_max_cool_time: 10
+follow_target_to_pocket_dimension: false

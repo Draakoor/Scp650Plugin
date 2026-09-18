@@ -6,8 +6,8 @@ using System.IO;
 using System.Threading.Tasks;
 using Exiled.API.Interfaces;
 using Exiled.API.Features;
-using MapEditorReborn.Events.Handlers;
-using MapEditorReborn.Events.EventArgs;
+using ProjectMER.Events.Handlers;
+using ProjectMER.Events.Arguments;
 using Interactables;
 using Interactables.Interobjects;
 using Interactables.Interobjects.DoorUtils;
@@ -19,6 +19,11 @@ namespace Scp650Plugin
 {
     public class Scp650Plugin : Plugin<Config>
     {
+        public override string Name => "Scp650Plugin";
+        public override string Prefix => "scp650";
+        public override Version Version => new Version(2, 0, 0);
+        public override Version RequiredExiledVersion => new Version(9, 14, 2);
+        public override string Author => "Draakoor / original SCP-650 contributors";
         public static Scp650Plugin Instance;
 
         public static List<Scp650ai> scp650s = new List<Scp650ai> { };
@@ -30,12 +35,16 @@ namespace Scp650Plugin
             Instance = this;
             Config.LoadPoses();
             RegisterEvents();
+            base.OnEnabled();
         }
 
         public override void OnDisabled()
         {
-            Instance = null;
             UnRegisterEvents();
+            foreach (var ai in scp650s.ToArray()) if (ai != null) UnityEngine.Object.Destroy(ai.gameObject);
+            scp650s.Clear();
+            Instance = null;
+            base.OnDisabled();
         }
 
         void RegisterEvents()
@@ -46,10 +55,8 @@ namespace Scp650Plugin
             Schematic.SchematicDestroyed += eventHandler.OnDespawn;
             Exiled.Events.Handlers.Server.RoundStarted += OnRoundStart;
             Exiled.Events.Handlers.Scp173.Blinking += eventHandler.OnBlinking;
-            if (!Config.FollowTargetToPocketDimension)
-            {
-                Exiled.Events.Handlers.Player.EnteringPocketDimension += eventHandler.OnPocketed;
-            }
+            Exiled.Events.Handlers.Player.EnteringPocketDimension += eventHandler.OnPocketed;
+            Exiled.Events.Handlers.Player.Died += eventHandler.OnPlayerDead;
         }
 
         void UnRegisterEvents()
@@ -58,10 +65,8 @@ namespace Scp650Plugin
             Schematic.SchematicDestroyed -= eventHandler.OnDespawn;
             Exiled.Events.Handlers.Server.RoundStarted -= OnRoundStart;
             Exiled.Events.Handlers.Scp173.Blinking -= eventHandler.OnBlinking;
-            if (!Config.FollowTargetToPocketDimension)
-            {
-                Exiled.Events.Handlers.Player.EnteringPocketDimension -= eventHandler.OnPocketed;
-            }
+            Exiled.Events.Handlers.Player.EnteringPocketDimension -= eventHandler.OnPocketed;
+            Exiled.Events.Handlers.Player.Died -= eventHandler.OnPlayerDead;
 
             eventHandler = null;
         }
@@ -84,8 +89,12 @@ namespace Scp650Plugin
                     continue;
                 }
                 Transform transform = possibleDoors.RandomItem().transform;
-                Vector3 pos = transform.position + 0.75f * (UnityEngine.Random.Range(0, 1) * 2f - 1f) * transform.forward;
-                MapEditorReborn.API.Features.ObjectSpawner.SpawnSchematic(Scp650Plugin.Instance.Config.SchematicName, pos, Quaternion.Euler(new Vector3(0f, UnityEngine.Random.Range(0f, 360f), 0f)), isStatic: false);
+                Vector3 pos = transform.position + 0.75f * (UnityEngine.Random.Range(0, 2) * 2f - 1f) * transform.forward;
+                if (ProjectMER.Features.ObjectSpawner.TrySpawnSchematic(Config.SchematicName, pos, Quaternion.Euler(new Vector3(0f, UnityEngine.Random.Range(0f, 360f), 0f)), out var spawned) && Config.LogsItslocation)
+                {
+                    var room = Room.Get(spawned.Position);
+                    Log.Info($"SCP-650 spawned: room={room?.Type}, zone={room?.Zone}, position={spawned.Position}. Use tbsite anomalies for the current location.");
+                }
             }
         }
     }
@@ -96,7 +105,7 @@ namespace Scp650Plugin
         {
             if (ev.Name.Equals(Scp650Plugin.Instance.Config.SchematicName, StringComparison.InvariantCultureIgnoreCase))
             {
-                ev.Schematic.IsStatic = false;
+                foreach (var toy in ev.Schematic.AdminToyBases) { toy.IsStatic = false; toy.MovementSmoothing = 0; }
                 Scp650Plugin.scp650s.Add(ev.Schematic.gameObject.AddComponent<Scp650ai>());
             }
         }
@@ -115,7 +124,7 @@ namespace Scp650Plugin
             {
                 if (ai.Target == ev.Player.ReferenceHub)
                 {
-                    ai.TargetKilled(ev.Attacker.ReferenceHub);
+                    ai.TargetKilled(ev.Attacker?.ReferenceHub);
                 }
             }
         }
@@ -126,13 +135,14 @@ namespace Scp650Plugin
             {
                 if (ev.Targets.Contains(Player.Get(ai.Target)))
                 {
-                    ai.TryTeleport((List<Player>)ev.Targets);
+                    ai.TryTeleport(ev.Targets.ToList());
                 }
             }
         }
 
         public void OnPocketed(EnteringPocketDimensionEventArgs ev)
         {
+            if (Scp650Plugin.Instance.Config.FollowTargetToPocketDimension) return;
             foreach (Scp650ai ai in Scp650Plugin.scp650s)
             {
                 if (ai.Target == ev.Player.ReferenceHub)

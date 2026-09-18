@@ -26,9 +26,9 @@ namespace Scp650Plugin
             for (int i = 0; i < @object.transform.childCount; i++)
             {
                 GameObject game = @object.transform.GetChild(i).gameObject;
-                if (game.TryGetComponent<MapEditorReborn.API.Features.Objects.PrimitiveObject>(out MapEditorReborn.API.Features.Objects.PrimitiveObject @object1))
+                if (game.TryGetComponent<AdminToys.PrimitiveObjectToy>(out AdminToys.PrimitiveObjectToy @object1))
                 {
-                    @object1.Primitive.MovementSmoothing = 0;
+                    @object1.MovementSmoothing = 0;
                 }
                 if (game.name.Contains("mixamorig"))
                 {
@@ -48,12 +48,13 @@ namespace Scp650Plugin
         public void ChangePose()
         {
             List<Poseture> posetures = new List<Poseture> { };
-            posetures.AddRange(Scp650Plugin.Instance.Config.poses.posetures);
-            posetures.Remove(poseture);
+            posetures.AddRange(Scp650Plugin.Instance.Config.poses.posetures.Where(p => p?.TransfromPerJoint != null));
+            if (posetures.Count == 0) return;
+            if (posetures.Count > 1) posetures.Remove(poseture);
             poseture = posetures.RandomItem();
             foreach (KeyValuePair<string, GameObject> pair in Joints)
             {
-                if (poseture.TransfromPerJoint.TryGetValue(pair.Key.Replace("mixamorig:", ""), out Vector3[] vector3s))
+                if (poseture.TransfromPerJoint.TryGetValue(pair.Key.Replace("mixamorig:", ""), out Vector3[] vector3s) && vector3s != null && vector3s.Length >= 2)
                 {
                     if (JointHelper.TryGetValue(pair.Key, out GameObject @object))
                     {
@@ -70,6 +71,11 @@ namespace Scp650Plugin
 
         void Update()
         {
+            if (Time.time < nextThink) return;
+            var elapsed = Mathf.Clamp(Time.time - previousThink, 0f, 0.5f);
+            previousThink = Time.time; nextThink = Time.time + 0.1f;
+            var targetPlayer = Target == null ? null : Player.Get(Target);
+            if (targetPlayer == null || !targetPlayer.IsAlive) { Target = null; LookingForTarget = true; }
             SeeingPlayers.Clear();
             foreach (ReferenceHub hub in ReferenceHub.AllHubs)
             {
@@ -77,7 +83,7 @@ namespace Scp650Plugin
                 {
                     continue;
                 }
-                if (IsWatching(this.transform.GetChild(0).transform.position, hub))
+                if (IsWatching(transform.position + Vector3.up * 1.1f, hub))
                 {
                     SeeingPlayers.Add(hub);
                 }
@@ -86,14 +92,7 @@ namespace Scp650Plugin
             {
                 if (LookingForTarget)
                 {
-                    List<ReferenceHub> targets = SeeingPlayers;
-                    foreach (ReferenceHub hub in targets)
-                    {
-                        if (!IsTargetable(hub))
-                        {
-                            targets.Remove(hub);
-                        }
-                    }
+                    List<ReferenceHub> targets = SeeingPlayers.Where(IsTargetable).ToList();
                     if (targets.Count == 0)
                     {
                         return;
@@ -115,7 +114,7 @@ namespace Scp650Plugin
             }
             if (Target != null)
             {
-                TargetFollowTimer += Time.deltaTime;
+                TargetFollowTimer += elapsed;
                 if (TargetFollowTimer >= FollowTime)
                 {
                     LookingForTarget = true;
@@ -124,7 +123,7 @@ namespace Scp650Plugin
                         return;
                     }
                 }
-                TargetTeleportTimer += Time.deltaTime;
+                TargetTeleportTimer += elapsed;
                 if (TargetTeleportTimer >= TeleportTime && SeeingPlayers.Count == 0)
                 {
                     TryTeleport();
@@ -137,11 +136,13 @@ namespace Scp650Plugin
             Target = null;
             if (killer == null)
             {
+                LookingForTarget = true;
                 return;
             }
             if (!config.ChangeTargetToKillerWhenTargetKilled)
             {
                 LookingForTarget = true;
+                return;
             }
             if (IsTargetable(killer))
             {
@@ -192,6 +193,7 @@ namespace Scp650Plugin
 
         public void TryTeleport(List<Player> blinker = null)
         {
+            if (Target == null || Player.Get(Target) == null || !Player.Get(Target).IsAlive) { Target = null; LookingForTarget = true; return; }
             if (Physics.Raycast(Target.PlayerCameraReference.position, -Target.PlayerCameraReference.forward.NormalizeIgnoreY(), out RaycastHit _, 3f))
             {
                 return;
@@ -297,7 +299,7 @@ namespace Scp650Plugin
                     maskLayer = VisionInformation.VisionLayerMask;
                 }
                 flag3 = (Physics.RaycastNonAlloc(new Ray(sourceCam.position, vector.normalized), VisionInformation.RaycastResult, flag2 ? magnitude : vector.magnitude, maskLayer) == 0);
-                if (VisionInformation.RaycastResult[0].collider.transform.root.gameObject.TryGetComponent<Scp650ai>(out _))
+                if (!flag3 && VisionInformation.RaycastResult[0].collider != null && VisionInformation.RaycastResult[0].collider.GetComponentInParent<Scp650ai>() == this)
                 {
                     flag3 = true;
                 }
@@ -336,6 +338,7 @@ namespace Scp650Plugin
 
         public ReferenceHub Target;
 
+        float nextThink, previousThink;
         bool LookingForTarget = true;
 
         float TargetFollowTimer;

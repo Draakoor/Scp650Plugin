@@ -1,0 +1,2763 @@
+{
+  "RootObjectId": 13724,
+  "Blocks": [
+    {
+      "Name": "mixamorig:Hips",
+      "ObjectId": 13794,
+      "ParentId": 13724,
+      "Position": {
+        "x": 0.0,
+        "y": 1.276,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:LeftUpLeg",
+      "ObjectId": 14078,
+      "ParentId": 13794,
+      "Position": {
+        "x": -0.10620065,
+        "y": -0.19397831,
+        "z": -0.0523821861
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:LeftLeg",
+      "ObjectId": 14286,
+      "ParentId": 14078,
+      "Position": {
+        "x": -0.00147959869,
+        "y": -0.6775144,
+        "z": -9.865686E-05
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 13492,
+      "ParentId": 14286,
+      "Position": {
+        "x": -0.00591586251,
+        "y": -0.587073267,
+        "z": 0.0109502524
+      },
+      "Rotation": {
+        "x": 358.7538,
+        "y": 359.9054,
+        "z": 0.673521459
+      },
+      "Scale": {
+        "x": 0.082501635,
+        "y": 0.09517057,
+        "z": 0.0824963
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13914,
+      "ParentId": 14286,
+      "Position": {
+        "x": 0.0134002967,
+        "y": -0.293913543,
+        "z": 0.00611478463
+      },
+      "Rotation": {
+        "x": 358.7538,
+        "y": 359.9054,
+        "z": 177.892288
+      },
+      "Scale": {
+        "x": -0.0626900643,
+        "y": -0.297496736,
+        "z": -0.0647849962
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13902,
+      "ParentId": 14286,
+      "Position": {
+        "x": -0.002873485,
+        "y": -0.29411155,
+        "z": -0.009609964
+      },
+      "Rotation": {
+        "x": 0.504588962,
+        "y": 89.8944244,
+        "z": 177.150772
+      },
+      "Scale": {
+        "x": -0.06269007,
+        "y": -0.2974968,
+        "z": -0.06478503
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14154,
+      "ParentId": 14286,
+      "Position": {
+        "x": -0.018598225,
+        "y": -0.293618739,
+        "z": 0.006657582
+      },
+      "Rotation": {
+        "x": 1.246188,
+        "y": 179.905411,
+        "z": 178.9017
+      },
+      "Scale": {
+        "x": -0.06269007,
+        "y": -0.297496825,
+        "z": -0.06478501
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14170,
+      "ParentId": 14286,
+      "Position": {
+        "x": -0.00232443679,
+        "y": -0.29342097,
+        "z": 0.0223823376
+      },
+      "Rotation": {
+        "x": 359.495422,
+        "y": 269.89444,
+        "z": 179.643234
+      },
+      "Scale": {
+        "x": -0.06269008,
+        "y": -0.297496647,
+        "z": -0.06478503
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14022,
+      "ParentId": 14078,
+      "Position": {
+        "x": 0.021265626,
+        "y": -0.3385343,
+        "z": -0.000400001183
+      },
+      "Rotation": {
+        "x": -2.24052016E-07,
+        "y": 3.13443849E-09,
+        "z": 178.396988
+      },
+      "Scale": {
+        "x": -0.08331457,
+        "y": -0.342774659,
+        "z": -0.08610907
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13682,
+      "ParentId": 14078,
+      "Position": {
+        "x": -0.000399999321,
+        "y": -0.338534355,
+        "z": -0.02126563
+      },
+      "Rotation": {
+        "x": 1.60082564E-07,
+        "y": 90.0,
+        "z": 178.397
+      },
+      "Scale": {
+        "x": -0.08331455,
+        "y": -0.34277463,
+        "z": -0.08610906
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13786,
+      "ParentId": 14078,
+      "Position": {
+        "x": -0.0212656222,
+        "y": -0.338534355,
+        "z": 0.000399993733
+      },
+      "Rotation": {
+        "x": 3.77572121E-07,
+        "y": 180.0,
+        "z": 178.397
+      },
+      "Scale": {
+        "x": -0.08331456,
+        "y": -0.342774659,
+        "z": -0.08610907
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14110,
+      "ParentId": 14078,
+      "Position": {
+        "x": 0.000400001649,
+        "y": -0.338534325,
+        "z": 0.0212656222
+      },
+      "Rotation": {
+        "x": 5.33608535E-08,
+        "y": 270.0,
+        "z": 178.397
+      },
+      "Scale": {
+        "x": -0.08331456,
+        "y": -0.342774659,
+        "z": -0.0861090645
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:LeftLeg",
+      "ObjectId": 13578,
+      "ParentId": 14078,
+      "Position": {
+        "x": -0.00147959683,
+        "y": -0.677514434,
+        "z": -9.866059E-05
+      },
+      "Rotation": {
+        "x": 2.13425278E-06,
+        "y": 2.861562E-08,
+        "z": 1.17823052
+      },
+      "Scale": {
+        "x": 0.109650038,
+        "y": 0.109650061,
+        "z": 0.109650068
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13762,
+      "ParentId": 14078,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.14633,
+        "y": 0.14633,
+        "z": 0.14633
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:RightUpLeg",
+      "ObjectId": 14216,
+      "ParentId": 13794,
+      "Position": {
+        "x": 0.114173859,
+        "y": -0.1947608,
+        "z": -0.04982483
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:RightLeg",
+      "ObjectId": 14038,
+      "ParentId": 14216,
+      "Position": {
+        "x": -0.0103597045,
+        "y": -0.6764213,
+        "z": 0.00279503316
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13462,
+      "ParentId": 14038,
+      "Position": {
+        "x": -0.00146044791,
+        "y": -0.293499351,
+        "z": 0.0214086175
+      },
+      "Rotation": {
+        "x": 359.719238,
+        "y": 269.1357,
+        "z": 179.456116
+      },
+      "Scale": {
+        "x": -0.06269009,
+        "y": -0.297496647,
+        "z": -0.06478501
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14070,
+      "ParentId": 14038,
+      "Position": {
+        "x": -0.0175234079,
+        "y": -0.293710232,
+        "z": 0.005468782
+      },
+      "Rotation": {
+        "x": 1.0591104,
+        "y": 179.140869,
+        "z": 178.677826
+      },
+      "Scale": {
+        "x": -0.06269007,
+        "y": -0.297496736,
+        "z": -0.06478503
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14042,
+      "ParentId": 14038,
+      "Position": {
+        "x": -0.00158252567,
+        "y": -0.294088483,
+        "z": -0.01059014
+      },
+      "Rotation": {
+        "x": 0.280769616,
+        "y": 89.1356659,
+        "z": 177.337875
+      },
+      "Scale": {
+        "x": -0.06269009,
+        "y": -0.297496736,
+        "z": -0.06478501
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13542,
+      "ParentId": 14038,
+      "Position": {
+        "x": 0.014480412,
+        "y": -0.2938776,
+        "z": 0.005349666
+      },
+      "Rotation": {
+        "x": 358.9409,
+        "y": 359.140869,
+        "z": 178.116165
+      },
+      "Scale": {
+        "x": -0.06269005,
+        "y": -0.297496647,
+        "z": -0.06478501
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 14084,
+      "ParentId": 14038,
+      "Position": {
+        "x": -0.00373853743,
+        "y": -0.587124944,
+        "z": 0.008988358
+      },
+      "Rotation": {
+        "x": 358.9409,
+        "y": 359.140869,
+        "z": 0.8974067
+      },
+      "Scale": {
+        "x": 0.08250162,
+        "y": 0.09517056,
+        "z": 0.08249634
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 13642,
+      "ParentId": 14216,
+      "Position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Rotation": {
+        "x": 359.560638,
+        "y": 0.08062376,
+        "z": 359.2039
+      },
+      "Scale": {
+        "x": 0.146330059,
+        "y": 0.146330029,
+        "z": 0.146329939
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13538,
+      "ParentId": 14216,
+      "Position": {
+        "x": 0.01656288,
+        "y": -0.338790178,
+        "z": 0.00217462331
+      },
+      "Rotation": {
+        "x": 359.560638,
+        "y": 0.0806237757,
+        "z": 177.600876
+      },
+      "Scale": {
+        "x": -0.0833146051,
+        "y": -0.3427749,
+        "z": -0.08610912
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13522,
+      "ParentId": 14216,
+      "Position": {
+        "x": -0.00513001531,
+        "y": -0.338649154,
+        "z": -0.0186621882
+      },
+      "Rotation": {
+        "x": 0.79610157,
+        "y": 90.07452,
+        "z": 177.9576
+      },
+      "Scale": {
+        "x": -0.08331458,
+        "y": -0.342774749,
+        "z": -0.0861091
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13982,
+      "ParentId": 14216,
+      "Position": {
+        "x": -0.0259631276,
+        "y": -0.338193119,
+        "z": 0.00302989781
+      },
+      "Rotation": {
+        "x": 0.439351141,
+        "y": 180.080612,
+        "z": 179.193115
+      },
+      "Scale": {
+        "x": -0.08331461,
+        "y": -0.3427748,
+        "z": -0.08610907
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14162,
+      "ParentId": 14216,
+      "Position": {
+        "x": -0.00427024066,
+        "y": -0.338334322,
+        "z": 0.0238667168
+      },
+      "Rotation": {
+        "x": 359.2039,
+        "y": 270.074524,
+        "z": 178.8364
+      },
+      "Scale": {
+        "x": -0.0833146,
+        "y": -0.342774779,
+        "z": -0.08610912
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:RightLeg",
+      "ObjectId": 13740,
+      "ParentId": 14216,
+      "Position": {
+        "x": -0.0103597045,
+        "y": -0.6764213,
+        "z": 0.00279503316
+      },
+      "Rotation": {
+        "x": 359.560638,
+        "y": 0.0806237459,
+        "z": 0.382106155
+      },
+      "Scale": {
+        "x": 0.109650068,
+        "y": 0.109649964,
+        "z": 0.109650053
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:Spine",
+      "ObjectId": 13718,
+      "ParentId": 13794,
+      "Position": {
+        "x": 0.00400000066,
+        "y": 0.00382125378,
+        "z": -0.0502835438
+      },
+      "Rotation": {
+        "x": 354.273682,
+        "y": 3.658661,
+        "z": 359.63446
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:Spine1",
+      "ObjectId": 13992,
+      "ParentId": 13718,
+      "Position": {
+        "x": 0.0009460591,
+        "y": 0.06496701,
+        "z": 0.008416808
+      },
+      "Rotation": {
+        "x": -4.27401E-07,
+        "y": 358.012878,
+        "z": -2.59432973E-08
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:LeftArm",
+      "ObjectId": 13868,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.244893074,
+        "y": 0.347653985,
+        "z": -0.0329464
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:LeftForeArm",
+      "ObjectId": 13814,
+      "ParentId": 13868,
+      "Position": {
+        "x": -0.0011068423,
+        "y": -0.4670716,
+        "z": 0.06667538
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13588,
+      "ParentId": 13814,
+      "Position": {
+        "x": 0.00489945,
+        "y": -0.218209788,
+        "z": 0.03280857
+      },
+      "Rotation": {
+        "x": 0.17674765,
+        "y": 277.039032,
+        "z": 184.705841
+      },
+      "Scale": {
+        "x": 0.0352050737,
+        "y": 0.223234028,
+        "z": 0.03637048
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14092,
+      "ParentId": 13814,
+      "Position": {
+        "x": -0.00525311846,
+        "y": -0.21920611,
+        "z": 0.025235882
+      },
+      "Rotation": {
+        "x": 6.308819,
+        "y": 187.01944,
+        "z": 178.219177
+      },
+      "Scale": {
+        "x": 0.0352050737,
+        "y": 0.223234043,
+        "z": 0.0363704823
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14236,
+      "ParentId": 13814,
+      "Position": {
+        "x": 0.00238208822,
+        "y": -0.220184729,
+        "z": 0.0151283778
+      },
+      "Rotation": {
+        "x": 359.823242,
+        "y": 97.03901,
+        "z": 172.08815
+      },
+      "Scale": {
+        "x": 0.0352050774,
+        "y": 0.223234,
+        "z": 0.03637048
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13880,
+      "ParentId": 13814,
+      "Position": {
+        "x": 0.0125345793,
+        "y": -0.219188213,
+        "z": 0.02270107
+      },
+      "Rotation": {
+        "x": 353.6912,
+        "y": 7.019454,
+        "z": 178.574814
+      },
+      "Scale": {
+        "x": 0.0352050662,
+        "y": 0.223234132,
+        "z": 0.0363704935
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 14120,
+      "ParentId": 13814,
+      "Position": {
+        "x": 0.006748032,
+        "y": -0.4381397,
+        "z": 0.0469441
+      },
+      "Rotation": {
+        "x": 353.6912,
+        "y": 7.019507,
+        "z": 1.35605276
+      },
+      "Scale": {
+        "x": 0.04632424,
+        "y": 0.07141918,
+        "z": 0.0463136174
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (3)",
+      "ObjectId": 14050,
+      "ParentId": 13868,
+      "Position": {
+        "x": 0.00739885634,
+        "y": -0.008124054,
+        "z": -0.00756483525
+      },
+      "Rotation": {
+        "x": 339.9094,
+        "y": 1.70543861,
+        "z": 270.1264
+      },
+      "Scale": {
+        "x": 0.182393834,
+        "y": 0.127888888,
+        "z": 0.121541917
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:LeftForeArm",
+      "ObjectId": 13556,
+      "ParentId": 13868,
+      "Position": {
+        "x": -0.00110684207,
+        "y": -0.467071623,
+        "z": 0.06667538
+      },
+      "Rotation": {
+        "x": 351.774017,
+        "y": 6.363074,
+        "z": 0.213683024
+      },
+      "Scale": {
+        "x": 0.0622621626,
+        "y": 0.0764659047,
+        "z": 0.0622562021
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13654,
+      "ParentId": 13868,
+      "Position": {
+        "x": 0.0117696188,
+        "y": -0.233871952,
+        "z": 0.0324760154
+      },
+      "Rotation": {
+        "x": 351.774017,
+        "y": 6.36305857,
+        "z": 177.432465
+      },
+      "Scale": {
+        "x": 0.0473121069,
+        "y": 0.239022672,
+        "z": 0.04889032
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13998,
+      "ParentId": 13868,
+      "Position": {
+        "x": -0.001756721,
+        "y": -0.235362008,
+        "z": 0.0221568756
+      },
+      "Rotation": {
+        "x": 0.954628468,
+        "y": 96.22504,
+        "z": 170.169876
+      },
+      "Scale": {
+        "x": 0.0473121,
+        "y": 0.239022508,
+        "z": 0.048890315
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13600,
+      "ParentId": 13868,
+      "Position": {
+        "x": -0.0121829156,
+        "y": -0.233404368,
+        "z": 0.0355408378
+      },
+      "Rotation": {
+        "x": 8.225975,
+        "y": 186.363037,
+        "z": 179.361542
+      },
+      "Scale": {
+        "x": 0.0473121144,
+        "y": 0.239022776,
+        "z": 0.048890315
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13922,
+      "ParentId": 13868,
+      "Position": {
+        "x": 0.00134345447,
+        "y": -0.23191452,
+        "z": 0.0458600223
+      },
+      "Rotation": {
+        "x": 359.04538,
+        "y": 276.225067,
+        "z": 186.624115
+      },
+      "Scale": {
+        "x": 0.0473121032,
+        "y": 0.239022627,
+        "z": 0.0488903224
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:Neck",
+      "ObjectId": 13570,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.0005387771,
+        "y": 0.424553245,
+        "z": -0.06142099
+      },
+      "Rotation": {
+        "x": 11.27701,
+        "y": 2.12496445E-07,
+        "z": -2.01024175E-08
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:Head",
+      "ObjectId": 14034,
+      "ParentId": 13570,
+      "Position": {
+        "x": 0.00167215918,
+        "y": 0.164742082,
+        "z": 0.0416726172
+      },
+      "Rotation": {
+        "x": 347.7558,
+        "y": 358.288177,
+        "z": 345.8003
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Sphere (5)",
+      "ObjectId": 13942,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.0278168079,
+        "y": 0.11236728,
+        "z": 0.03629821
+      },
+      "Rotation": {
+        "x": 351.712158,
+        "y": 0.393318623,
+        "z": 345.413574
+      },
+      "Scale": {
+        "x": 0.195407987,
+        "y": 0.197973758,
+        "z": 0.230756924
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (4)",
+      "ObjectId": 14304,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.02461701,
+        "y": 0.10400188,
+        "z": 0.07044326
+      },
+      "Rotation": {
+        "x": 36.4370155,
+        "y": 347.293762,
+        "z": 341.9549
+      },
+      "Scale": {
+        "x": 0.195407987,
+        "y": 0.168446,
+        "z": 0.252646178
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (3)",
+      "ObjectId": 13582,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.0113975238,
+        "y": 0.05836144,
+        "z": 0.118402913
+      },
+      "Rotation": {
+        "x": 293.69577,
+        "y": 142.348236,
+        "z": 218.324112
+      },
+      "Scale": {
+        "x": 0.1844802,
+        "y": 0.140831113,
+        "z": 0.302663565
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (1)",
+      "ObjectId": 13628,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.0124008832,
+        "y": 0.0617418364,
+        "z": 0.1140593
+      },
+      "Rotation": {
+        "x": 294.797852,
+        "y": 144.398987,
+        "z": 216.454163
+      },
+      "Scale": {
+        "x": 0.175367743,
+        "y": 0.05782424,
+        "z": 0.245542213
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (2)",
+      "ObjectId": 13862,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.0157984216,
+        "y": 0.07367932,
+        "z": 0.103476346
+      },
+      "Rotation": {
+        "x": 292.4355,
+        "y": 139.692764,
+        "z": 220.767517
+      },
+      "Scale": {
+        "x": 0.188080177,
+        "y": 0.153899357,
+        "z": 0.245155275
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule",
+      "ObjectId": 13692,
+      "ParentId": 14034,
+      "Position": {
+        "x": -0.00165341015,
+        "y": 0.009583995,
+        "z": 0.134500787
+      },
+      "Rotation": {
+        "x": 285.5041,
+        "y": 110.175537,
+        "z": 248.795563
+      },
+      "Scale": {
+        "x": 0.152080446,
+        "y": 0.0578242131,
+        "z": 0.200115919
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 13472,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.0237623118,
+        "y": 0.09302143,
+        "z": 0.006071295
+      },
+      "Rotation": {
+        "x": 301.875977,
+        "y": 22.689024,
+        "z": 331.84137
+      },
+      "Scale": {
+        "x": 0.195407987,
+        "y": 0.197973788,
+        "z": 0.2380363
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14060,
+      "ParentId": 14034,
+      "Position": {
+        "x": 0.0263798982,
+        "y": 0.107589185,
+        "z": 0.04304774
+      },
+      "Rotation": {
+        "x": 13.8650045,
+        "y": 354.6035,
+        "z": 345.1263
+      },
+      "Scale": {
+        "x": 0.195407987,
+        "y": 0.197973788,
+        "z": 0.252646178
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14198,
+      "ParentId": 13570,
+      "Position": {
+        "x": 0.00181978371,
+        "y": 0.168398023,
+        "z": 0.046445705
+      },
+      "Rotation": {
+        "x": 5.541437,
+        "y": 1.6289469,
+        "z": 359.833954
+      },
+      "Scale": {
+        "x": 0.101881355,
+        "y": 0.1018814,
+        "z": 0.1018814
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13846,
+      "ParentId": 13570,
+      "Position": {
+        "x": 0.00133260956,
+        "y": 0.08244198,
+        "z": 0.03811682
+      },
+      "Rotation": {
+        "x": 5.541436,
+        "y": 1.6289469,
+        "z": 359.833954
+      },
+      "Scale": {
+        "x": 0.101881355,
+        "y": 0.08645589,
+        "z": 0.101881407
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:RightArm",
+      "ObjectId": 14116,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.244595468,
+        "y": 0.346235156,
+        "z": -0.0471371673
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "mixamorig:RightForeArm",
+      "ObjectId": 13702,
+      "ParentId": 14116,
+      "Position": {
+        "x": -0.0171535779,
+        "y": -0.46769926,
+        "z": 0.0597207844
+      },
+      "Rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "BlockType": 0
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14260,
+      "ParentId": 13702,
+      "Position": {
+        "x": 0.00454615662,
+        "y": -0.219911844,
+        "z": 0.0119985985
+      },
+      "Rotation": {
+        "x": 356.776672,
+        "y": 2.94053459,
+        "z": 177.089386
+      },
+      "Scale": {
+        "x": -0.03507786,
+        "y": -0.222798616,
+        "z": -0.0362389721
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13514,
+      "ParentId": 13702,
+      "Position": {
+        "x": -0.00500788772,
+        "y": -0.220197424,
+        "z": 0.00369878439
+      },
+      "Rotation": {
+        "x": 1.30552769,
+        "y": 92.86702,
+        "z": 175.172852
+      },
+      "Scale": {
+        "x": -0.0350778364,
+        "y": -0.2227986,
+        "z": -0.0362389535
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13950,
+      "ParentId": 13702,
+      "Position": {
+        "x": -0.0133088548,
+        "y": -0.219484851,
+        "z": 0.0132294167
+      },
+      "Rotation": {
+        "x": 3.223308,
+        "y": 182.9405,
+        "z": 179.7046
+      },
+      "Scale": {
+        "x": -0.0350778438,
+        "y": -0.222798526,
+        "z": -0.0362389646
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13594,
+      "ParentId": 13702,
+      "Position": {
+        "x": -0.00375486445,
+        "y": -0.21919924,
+        "z": 0.021529289
+      },
+      "Rotation": {
+        "x": 358.694458,
+        "y": 272.866974,
+        "z": 181.62114
+      },
+      "Scale": {
+        "x": -0.03507785,
+        "y": -0.222798645,
+        "z": -0.0362389572
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 13552,
+      "ParentId": 13702,
+      "Position": {
+        "x": -0.009212385,
+        "y": -0.4390763,
+        "z": 0.02421762
+      },
+      "Rotation": {
+        "x": 356.776672,
+        "y": 2.94051456,
+        "z": 359.870636
+      },
+      "Scale": {
+        "x": 0.04615678,
+        "y": 0.07127999,
+        "z": 0.046146173
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "mixamorig:RightForeArm",
+      "ObjectId": 14194,
+      "ParentId": 14116,
+      "Position": {
+        "x": -0.0171535816,
+        "y": -0.46769923,
+        "z": 0.05972078
+      },
+      "Rotation": {
+        "x": 352.6653,
+        "y": 2.76390243,
+        "z": 358.813568
+      },
+      "Scale": {
+        "x": 0.06226221,
+        "y": 0.07646596,
+        "z": 0.06225617
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (3)",
+      "ObjectId": 14008,
+      "ParentId": 14116,
+      "Position": {
+        "x": -0.008031283,
+        "y": -0.007692034,
+        "z": -0.00719943969
+      },
+      "Rotation": {
+        "x": 340.790253,
+        "y": 1.70256567,
+        "z": 87.66691
+      },
+      "Scale": {
+        "x": 0.182393774,
+        "y": 0.127888918,
+        "z": 0.121541947
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13782,
+      "ParentId": 14116,
+      "Position": {
+        "x": -0.00747365225,
+        "y": -0.232437178,
+        "z": 0.0425025225
+      },
+      "Rotation": {
+        "x": 357.6547,
+        "y": 272.461853,
+        "z": 185.737869
+      },
+      "Scale": {
+        "x": -0.04731213,
+        "y": -0.239022672,
+        "z": -0.0488902964
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13610,
+      "ParentId": 14116,
+      "Position": {
+        "x": -0.02031987,
+        "y": -0.2334463,
+        "z": 0.0312941074
+      },
+      "Rotation": {
+        "x": 7.33468151,
+        "y": 182.7639,
+        "z": 180.761627
+      },
+      "Scale": {
+        "x": -0.0473121367,
+        "y": -0.2390227,
+        "z": -0.048890315
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14268,
+      "ParentId": 14116,
+      "Position": {
+        "x": -0.009082028,
+        "y": -0.235501558,
+        "z": 0.0185993519
+      },
+      "Rotation": {
+        "x": 2.34529567,
+        "y": 92.46185,
+        "z": 171.056137
+      },
+      "Scale": {
+        "x": -0.0473121665,
+        "y": -0.239022672,
+        "z": -0.048890315
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13624,
+      "ParentId": 14116,
+      "Position": {
+        "x": 0.00376404054,
+        "y": -0.234492391,
+        "z": 0.0298077445
+      },
+      "Rotation": {
+        "x": 352.6653,
+        "y": 2.76389384,
+        "z": 176.032333
+      },
+      "Scale": {
+        "x": -0.0473121442,
+        "y": -0.239022851,
+        "z": -0.04889033
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (4)",
+      "ObjectId": 13468,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.00135671848,
+        "y": 0.143511012,
+        "z": 0.0328220837
+      },
+      "Rotation": {
+        "x": 9.088626,
+        "y": 1.61854267,
+        "z": 359.832642
+      },
+      "Scale": {
+        "x": 0.2859312,
+        "y": 0.0492770076,
+        "z": 0.222985387
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14244,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.00170869892,
+        "y": 0.190798342,
+        "z": 0.0403268822
+      },
+      "Rotation": {
+        "x": 9.088625,
+        "y": 1.61854279,
+        "z": 359.832642
+      },
+      "Scale": {
+        "x": 0.2859312,
+        "y": 0.147830978,
+        "z": 0.222985417
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (2)",
+      "ObjectId": 13648,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0006239086,
+        "y": 0.19818455,
+        "z": 0.001811103
+      },
+      "Rotation": {
+        "x": 354.264465,
+        "y": 1.6615802,
+        "z": 89.83391
+      },
+      "Scale": {
+        "x": 0.207582921,
+        "y": 0.1784892,
+        "z": 0.216935828
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (3)",
+      "ObjectId": 13670,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.00119515357,
+        "y": 0.105141841,
+        "z": 0.0310516469
+      },
+      "Rotation": {
+        "x": 4.432377,
+        "y": 1.63217008,
+        "z": 359.834229
+      },
+      "Scale": {
+        "x": 0.275596321,
+        "y": 0.0492769927,
+        "z": 0.222985327
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (2)",
+      "ObjectId": 13836,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.000823265465,
+        "y": 0.0420447737,
+        "z": 0.0244422462
+      },
+      "Rotation": {
+        "x": 354.879333,
+        "y": 1.65979064,
+        "z": 359.834076
+      },
+      "Scale": {
+        "x": 0.3184313,
+        "y": 0.0381208956,
+        "z": 0.2264781
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (2)",
+      "ObjectId": 13734,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0692535862,
+        "y": 0.0107874414,
+        "z": 0.111252673
+      },
+      "Rotation": {
+        "x": 356.5845,
+        "y": 21.3989372,
+        "z": 81.78728
+      },
+      "Scale": {
+        "x": 0.0332516953,
+        "y": 0.06020404,
+        "z": 0.0332516842
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (3)",
+      "ObjectId": 13504,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.125194117,
+        "y": -0.000228065983,
+        "z": 0.0746409744
+      },
+      "Rotation": {
+        "x": 4.92883825,
+        "y": 47.07572,
+        "z": 81.75027
+      },
+      "Scale": {
+        "x": 0.03325168,
+        "y": 0.04543918,
+        "z": 0.0332516879
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13884,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.139582172,
+        "y": 0.0152657153,
+        "z": 0.002787696
+      },
+      "Rotation": {
+        "x": 2.9858315,
+        "y": 99.05591,
+        "z": 355.267731
+      },
+      "Scale": {
+        "x": 0.1036207,
+        "y": 0.0277794525,
+        "z": 0.03325169
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (4)",
+      "ObjectId": 14088,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.136976436,
+        "y": -0.009872092,
+        "z": 0.00166900782
+      },
+      "Rotation": {
+        "x": 8.83148,
+        "y": 98.5670242,
+        "z": 85.3424
+      },
+      "Scale": {
+        "x": 0.0332516879,
+        "y": 0.06872983,
+        "z": 0.0332516842
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule",
+      "ObjectId": 14252,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.08927734,
+        "y": 0.03408867,
+        "z": -0.072741814
+      },
+      "Rotation": {
+        "x": 357.738739,
+        "y": 147.229416,
+        "z": 25.0906887
+      },
+      "Scale": {
+        "x": 0.114763431,
+        "y": 0.0318691432,
+        "z": 0.0332516767
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (5)",
+      "ObjectId": 13772,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.08814651,
+        "y": 0.0076920623,
+        "z": -0.07358575
+      },
+      "Rotation": {
+        "x": 341.409241,
+        "y": 143.064865,
+        "z": 116.508713
+      },
+      "Scale": {
+        "x": 0.0381840169,
+        "y": 0.06731741,
+        "z": 0.0332516767
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (5)",
+      "ObjectId": 13708,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.00968725048,
+        "y": 0.149258822,
+        "z": 0.003004554
+      },
+      "Rotation": {
+        "x": 354.879333,
+        "y": 1.65979135,
+        "z": 9.38609
+      },
+      "Scale": {
+        "x": 0.31843105,
+        "y": 0.05891247,
+        "z": 0.256858081
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (1)",
+      "ObjectId": 13752,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.00599743,
+        "y": 0.0155527312,
+        "z": 0.123668782
+      },
+      "Rotation": {
+        "x": 354.264465,
+        "y": 1.661579,
+        "z": 270.5057
+      },
+      "Scale": {
+        "x": 0.0332516879,
+        "y": 0.06020405,
+        "z": 0.03325168
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (2)",
+      "ObjectId": 14004,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.06269146,
+        "y": 0.0111681912,
+        "z": 0.115041889
+      },
+      "Rotation": {
+        "x": 356.472839,
+        "y": 341.909882,
+        "z": 277.901062
+      },
+      "Scale": {
+        "x": 0.03325169,
+        "y": 0.0602040477,
+        "z": 0.0332516842
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (3)",
+      "ObjectId": 13564,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.120703481,
+        "y": 0.0004815163,
+        "z": 0.0817027241
+      },
+      "Rotation": {
+        "x": 4.69332838,
+        "y": 316.1947,
+        "z": 278.017
+      },
+      "Scale": {
+        "x": 0.0332516842,
+        "y": 0.04543918,
+        "z": 0.0332516879
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13484,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.139101788,
+        "y": 0.0160699077,
+        "z": 0.01079101
+      },
+      "Rotation": {
+        "x": 2.6580584,
+        "y": 264.236145,
+        "z": 4.774963
+      },
+      "Scale": {
+        "x": 0.1036207,
+        "y": 0.0277794525,
+        "z": 0.0332516842
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (4)",
+      "ObjectId": 13686,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.136709571,
+        "y": -0.009082322,
+        "z": 0.009528782
+      },
+      "Rotation": {
+        "x": 8.503348,
+        "y": 264.729,
+        "z": 274.697876
+      },
+      "Scale": {
+        "x": 0.0332516879,
+        "y": 0.0687298,
+        "z": 0.03325168
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule",
+      "ObjectId": 14186,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.0931066945,
+        "y": 0.0346150957,
+        "z": -0.06750405
+      },
+      "Rotation": {
+        "x": 357.551941,
+        "y": 216.049316,
+        "z": 335.182251
+      },
+      "Scale": {
+        "x": 0.114763431,
+        "y": 0.0318691358,
+        "z": 0.03325168
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule (5)",
+      "ObjectId": 13872,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.0921784,
+        "y": 0.008212423,
+        "z": -0.06840713
+      },
+      "Rotation": {
+        "x": 341.2033,
+        "y": 220.137619,
+        "z": 243.764252
+      },
+      "Scale": {
+        "x": 0.03818402,
+        "y": 0.06731743,
+        "z": 0.03325169
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (5)",
+      "ObjectId": 14232,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.01070426,
+        "y": 0.149199978,
+        "z": 0.00241894252
+      },
+      "Rotation": {
+        "x": 354.879333,
+        "y": 1.65979075,
+        "z": 350.282043
+      },
+      "Scale": {
+        "x": 0.318431079,
+        "y": 0.058912456,
+        "z": 0.256858021
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule",
+      "ObjectId": 13614,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.0006630378,
+        "y": 0.03247304,
+        "z": -0.096021764
+      },
+      "Rotation": {
+        "x": 354.264465,
+        "y": 1.661579,
+        "z": 270.5057
+      },
+      "Scale": {
+        "x": 0.0332516879,
+        "y": 0.06774161,
+        "z": 0.03325168
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (1)",
+      "ObjectId": 13606,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.000921070459,
+        "y": 0.07673072,
+        "z": 0.024362592
+      },
+      "Rotation": {
+        "x": 351.129974,
+        "y": 1.67077267,
+        "z": 359.832733
+      },
+      "Scale": {
+        "x": 0.3184313,
+        "y": 0.0794611,
+        "z": 0.211426377
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 13968,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0004992721,
+        "y": 0.118979573,
+        "z": 0.005429838
+      },
+      "Rotation": {
+        "x": 354.879333,
+        "y": 1.65979064,
+        "z": 359.834076
+      },
+      "Scale": {
+        "x": 0.318431139,
+        "y": 0.0764918,
+        "z": 0.256858081
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (2)",
+      "ObjectId": 13548,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.004796888,
+        "y": 0.347612321,
+        "z": 0.0275972132
+      },
+      "Rotation": {
+        "x": 48.47197,
+        "y": 1.45836329,
+        "z": 359.750732
+      },
+      "Scale": {
+        "x": 0.324270964,
+        "y": 0.135111228,
+        "z": 0.3126887
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13906,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.00616441667,
+        "y": 0.261904776,
+        "z": 0.0838281661
+      },
+      "Rotation": {
+        "x": 67.0476,
+        "y": 1.25473022,
+        "z": 359.5762
+      },
+      "Scale": {
+        "x": 0.294016629,
+        "y": 0.134194985,
+        "z": 0.246246353
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14158,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.00534793828,
+        "y": 0.321163774,
+        "z": 0.0494430028
+      },
+      "Rotation": {
+        "x": 50.912632,
+        "y": 1.44152653,
+        "z": 359.737885
+      },
+      "Scale": {
+        "x": 0.294016629,
+        "y": 0.135111228,
+        "z": 0.265080273
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (6)",
+      "ObjectId": 14256,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.001553851,
+        "y": 0.351592481,
+        "z": -0.0460163243
+      },
+      "Rotation": {
+        "x": 357.436,
+        "y": 1.65238178,
+        "z": 359.834564
+      },
+      "Scale": {
+        "x": 0.385545045,
+        "y": 0.0477774329,
+        "z": 0.204621077
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13638,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.103465855,
+        "y": 0.330268979,
+        "z": -0.0339801162
+      },
+      "Rotation": {
+        "x": 347.7726,
+        "y": 0.4605935,
+        "z": 9.567297
+      },
+      "Scale": {
+        "x": 0.196656749,
+        "y": 0.235542312,
+        "z": 0.1857485
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (6)",
+      "ObjectId": 13974,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.0263848957,
+        "y": 0.247223273,
+        "z": -0.00546996575
+      },
+      "Rotation": {
+        "x": 354.879333,
+        "y": 1.65979159,
+        "z": 9.386088
+      },
+      "Scale": {
+        "x": 0.31843105,
+        "y": 0.07657429,
+        "z": 0.256858259
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (2)",
+      "ObjectId": 13850,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.09345032,
+        "y": 0.3110914,
+        "z": -0.00378874526
+      },
+      "Rotation": {
+        "x": 327.519958,
+        "y": 356.4897,
+        "z": 357.149048
+      },
+      "Scale": {
+        "x": 0.196656749,
+        "y": 0.320667356,
+        "z": 0.185748488
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13560,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.086143665,
+        "y": 0.2730645,
+        "z": 0.06286231
+      },
+      "Rotation": {
+        "x": 62.19797,
+        "y": 9.831764,
+        "z": 34.2674065
+      },
+      "Scale": {
+        "x": 0.222149521,
+        "y": 0.130506888,
+        "z": 0.246138573
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule",
+      "ObjectId": 13934,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.086143665,
+        "y": 0.2730645,
+        "z": 0.06286231
+      },
+      "Rotation": {
+        "x": 62.1979637,
+        "y": 9.831769,
+        "z": 34.2674179
+      },
+      "Scale": {
+        "x": 0.1808888,
+        "y": 0.06616991,
+        "z": 0.23976092
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14264,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.103248052,
+        "y": 0.3296725,
+        "z": -0.03991657
+      },
+      "Rotation": {
+        "x": 347.779663,
+        "y": 2.90096021,
+        "z": 350.094574
+      },
+      "Scale": {
+        "x": 0.196656778,
+        "y": 0.235542282,
+        "z": 0.1857485
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (6)",
+      "ObjectId": 13758,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0274526812,
+        "y": 0.247067913,
+        "z": -0.007016085
+      },
+      "Rotation": {
+        "x": 354.879333,
+        "y": 1.65979064,
+        "z": 350.282043
+      },
+      "Scale": {
+        "x": 0.31843105,
+        "y": 0.0765742958,
+        "z": 0.256858259
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (2)",
+      "ObjectId": 13892,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.09487124,
+        "y": 0.310547829,
+        "z": -0.009197012
+      },
+      "Rotation": {
+        "x": 327.550232,
+        "y": 7.00968456,
+        "z": 2.460853
+      },
+      "Scale": {
+        "x": 0.196656778,
+        "y": 0.320667416,
+        "z": 0.185748488
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14146,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0911824852,
+        "y": 0.2725529,
+        "z": 0.05776981
+      },
+      "Rotation": {
+        "x": 62.14912,
+        "y": 352.838867,
+        "z": 325.032257
+      },
+      "Scale": {
+        "x": 0.222149521,
+        "y": 0.130506888,
+        "z": 0.246138573
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Capsule",
+      "ObjectId": 13676,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0911824852,
+        "y": 0.2725529,
+        "z": 0.05776981
+      },
+      "Rotation": {
+        "x": 62.1491356,
+        "y": 352.838867,
+        "z": 325.032257
+      },
+      "Scale": {
+        "x": 0.180888817,
+        "y": 0.06616992,
+        "z": 0.239760891
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 1,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (4)",
+      "ObjectId": 13480,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.000336822151,
+        "y": 0.378134727,
+        "z": -0.0497244447
+      },
+      "Rotation": {
+        "x": 314.7514,
+        "y": 1.81168962,
+        "z": 359.765259
+      },
+      "Scale": {
+        "x": 0.374039531,
+        "y": 0.21309,
+        "z": 0.1864218
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (5)",
+      "ObjectId": 14054,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.0005334843,
+        "y": 0.252175331,
+        "z": -0.0200002976
+      },
+      "Rotation": {
+        "x": 353.2316,
+        "y": 1.6645956,
+        "z": 359.8336
+      },
+      "Scale": {
+        "x": 0.34932068,
+        "y": 0.1005777,
+        "z": 0.2378813
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 14126,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.1962447,
+        "y": 0.339595318,
+        "z": -0.0432858951
+      },
+      "Rotation": {
+        "x": 354.264465,
+        "y": 1.66158044,
+        "z": 89.83391
+      },
+      "Scale": {
+        "x": 0.1349266,
+        "y": 0.127888918,
+        "z": 0.12154194
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder",
+      "ObjectId": 14012,
+      "ParentId": 13992,
+      "Position": {
+        "x": -0.0004262599,
+        "y": 0.339030236,
+        "z": -0.04890945
+      },
+      "Rotation": {
+        "x": 354.264465,
+        "y": 1.66158044,
+        "z": 89.83391
+      },
+      "Scale": {
+        "x": 0.1349266,
+        "y": 0.199328855,
+        "z": 0.12154194
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13618,
+      "ParentId": 13992,
+      "Position": {
+        "x": 0.199390531,
+        "y": 0.33845365,
+        "z": -0.0546478331
+      },
+      "Rotation": {
+        "x": 354.264465,
+        "y": 1.66158044,
+        "z": 89.83391
+      },
+      "Scale": {
+        "x": 0.1349266,
+        "y": 0.127888918,
+        "z": 0.12154194
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13778,
+      "ParentId": 13718,
+      "Position": {
+        "x": 0.00161274406,
+        "y": 0.0116882361,
+        "z": 0.0243019387
+      },
+      "Rotation": {
+        "x": 1.31261456,
+        "y": 3.61385441,
+        "z": 359.6362
+      },
+      "Scale": {
+        "x": 0.280307,
+        "y": 0.2190509,
+        "z": 0.219050869
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Cylinder (1)",
+      "ObjectId": 13768,
+      "ParentId": 13718,
+      "Position": {
+        "x": 0.00194291235,
+        "y": 0.05081263,
+        "z": 0.0255862828
+      },
+      "Rotation": {
+        "x": 1.31261408,
+        "y": 3.61385441,
+        "z": 359.6362
+      },
+      "Scale": {
+        "x": 0.280307,
+        "y": 0.02847025,
+        "z": 0.219050869
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 2,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (1)",
+      "ObjectId": 13840,
+      "ParentId": 13794,
+      "Position": {
+        "x": 0.00400000066,
+        "y": -0.06909001,
+        "z": -0.0397411734
+      },
+      "Rotation": {
+        "x": 12.103199,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.298225135,
+        "y": 0.309669167,
+        "z": 0.2357437
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere (2)",
+      "ObjectId": 13938,
+      "ParentId": 13794,
+      "Position": {
+        "x": 0.00400000066,
+        "y": -0.08028531,
+        "z": -0.0421338752
+      },
+      "Rotation": {
+        "x": 12.103199,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.317050576,
+        "y": 0.190901771,
+        "z": 0.2530238
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 13574,
+      "ParentId": 13794,
+      "Position": {
+        "x": 0.00400000066,
+        "y": -0.111402392,
+        "z": -0.04674595
+      },
+      "Rotation": {
+        "x": 19.3376884,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.3262701,
+        "y": 0.266194016,
+        "z": 0.263994455
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    },
+    {
+      "Name": "Sphere",
+      "ObjectId": 14296,
+      "ParentId": 13794,
+      "Position": {
+        "x": 0.004,
+        "y": -0.006000042,
+        "z": -0.03
+      },
+      "Rotation": {
+        "x": 6.94873142,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "Scale": {
+        "x": 0.280307,
+        "y": 0.18671754,
+        "z": 0.219050929
+      },
+      "BlockType": 1,
+      "Properties": {
+        "PrimitiveType": 0,
+        "Color": "000000FF"
+      }
+    }
+  ]
+}

@@ -19,7 +19,7 @@ namespace Scp650Plugin
         //Setting
         public bool IsEnabled { get; set; } = true;
         public bool Debug { get; set; } = false;
-        public string SchematicName { get; set; } = "scp650";
+        public string SchematicName { get; set; } = "SCP650";
         public string PoseFolderPath { get; set; } = Path.Combine(Paths.Configs, "SCP-650 poses");
         public string PoseFile { get; set; } = "global.yml";
 
@@ -76,7 +76,7 @@ namespace Scp650Plugin
             else
             {
                 poses = Loader.Deserializer.Deserialize<Poses>(File.ReadAllText(filePath));
-                File.WriteAllText(filePath, Loader.Serializer.Serialize(poses));
+                if (poses == null) poses = new Poses();
             }
         }
         public Poses poses;

@@ -1,39 +1,31 @@
-# Scp650plugin
-A plugin for SCP: Secret Laboratory (based on the Exiled framework) that adds the eerie behavior of SCP-650, the “Startling Statue.”
+# SCP-650 — 2.0.0
 
-When a player enters the same room as SCP-650, the statue will mysteriously move whenever it’s not being directly observed — often appearing closer each time you look away. Its only purpose is to unsettle and surprise players by suddenly appearing behind them or in unexpected positions, creating a creepy and tense atmosphere.
+A stalking statue that changes pose and teleports when unobserved. It selects eligible human targets, reacts to SCP-173 blinks and can change target after a death. Defaults limit spawning to one statue.
 
-Inspired by SCP Foundation lore, this mod brings SCP-650 to life as a passive but terrifying entity that loves to make you jump.
+Updated for **SCP:SL 14.2.7 / EXILED 9.14.2 / LabAPI 1.1.7 / ProjectMER 2026.7.6.1**. [Download the release](https://github.com/Draakoor/Scp650Plugin/releases/tag/v2.0.0).
 
-![20251028011456_1](https://github.com/user-attachments/assets/4eed9e8c-5efc-4961-b032-2cfb593194a4)
+## Installation
 
-Requirements:
+1. Back up the existing plugin and its configuration, then stop the server.
+2. Install the matching ProjectMER and EXILED.
+3. Extract the release ZIP: merge `EXILED/` into the EXILED configuration root, and `LabAPI/` into the SCP Secret Laboratory LabAPI root. Replace the old plugin DLL; do not keep duplicate versions under different filenames.
+4. The ZIP includes a ready server preset at `EXILED/Configs/Plugins/scp650/7777.yml`. Rename `7777.yml` for another server port. Merge its keys into existing settings if you want to retain your own configuration.
+5. Start the server. SCP-650 spawns when a normal round starts; its room, zone and position are logged when location logging is enabled.
 
-0. Exiled framework. [https://github.com/ex-team/EXILED](https://github.com/ExMod-Team/EXILED)
-1. MapEditorReborn plugin. [https://github.com/Michal78900/MapEditorReborn](https://github.com/rockysx27/MapEditorReborn)
+For manual installation, copy `Scp650Plugin.dll` into `EXILED/Plugins/`, and `Schematics/SCP650` into `LabAPI/configs/ProjectMER/Schematics/`. Copy `Poses/global.yml` → `EXILED/Configs/SCP-650 poses/global.yml`.
 
-Installation:
-1. Export the dependency `Configs` File from the .zip to the EXILED folder in the %appdata%, and override.
-2. Install scp650plugin.dll to %appdata%\Roaming\Exiled\Plugins.
-3. **Run Local Admin. And Exit.**
-5. Check out whether it operates normally.
+The release ZIP includes the plugin, model, configuration and poses. Framework/API dependency binaries must already be installed and are not bundled. On Linux these configuration roots are normally under `/home/container/.config/`; on Windows they are under the server account’s application-data directory.
 
-**Edit Poses/Create Poses:**
-1. Download SL-CustomObjects. https://github.com/Michal78900/MapEditorReborn/releases/tag/2.1.2
-2. Load scp650 schematic folder. By using 'import schematic' of bar 'schematic'.
-3. Add 'Pose Recorder'script to root object: SCP-650.
-4. Edit property 'size' of 'Objects' of the script to 13.
-5. Drag all mixamorig:{joint name} to each Elements of the property.
-5-1. If you're going to add more joint to edit, you can add more mixamorig.
-6. **A primitive object with mixamorig in its name means that it will position a joint with the same name on same position.**
-7. Make your poses. **SCALE DOESN'T SUPPORTED.**
-8. Press play button. Then there will be a log on console tab.
-9. Press it to see all of log content. And copy it.
-10. Open global.yml. And write following.
+## Usage
 
-```
-- pose_name: {pose_name_here}
-  transform_per_joint:
-{paste_console_content_here}
-```
-11. If you want to set the pos to default:standing, just select all mixamorig and set rotation to 0 0 0.
+The original model and pose definitions from the owner’s 1.3 release are bundled. Linux names are case-sensitive: the schematic name is `SCP650`. The pose folder defaults to the local EXILED Configs path; the example config intentionally omits a machine-specific absolute path.
+
+The `tbsite anomalies` console helper mentioned by the Technikbudde build belongs to the optional TechnikbuddeSite plugin; this standalone plugin does not require it.
+
+## Source and validation
+
+[BUILD.md](BUILD.md) documents the standalone build. The C# gameplay sources are the compatible version already used on Draakoors Technikbudde. [RELEASE-NOTES.md](RELEASE-NOTES.md) records the port changes and validation limits.
+
+## Attribution
+
+Original SCP-650 plugin contributors and Draakoor. Model and pose assets originate from this repository’s 1.3 release. No new blanket license is asserted over the original authors’ work. Preserve the existing notices when redistributing source or assets.
