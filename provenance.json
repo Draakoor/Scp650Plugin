@@ -1,10 +1,10 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "source_repository": "Draakoor/Scp650Plugin",
-  "gameplay_source": "https://github.com/Draakoor/technikbudde-scpsl/tree/v1.5.0/src/Scp650Plugin",
+  "gameplay_source": "https://github.com/Draakoor/technikbudde-scpsl/tree/v1.6.0/src/Scp650Plugin",
   "compatibility": {
-    "scpsl": "14.2.7",
-    "exiled": "9.14.2",
+    "scpsl": "14.2.8",
+    "exiled": "9.15.2",
     "labapi": "1.1.7",
     "projectmer": "2026.7.6.1"
   },
@@ -34,5 +34,6 @@
       "source_statement": "Uploader offers free use with credit and states that sources include public domain and Creative Commons recordings."
     }
   ],
-  "feature_update": "Spatial stone movement and rediscovery sounds"
+  "feature_update": "Spatial stone movement and rediscovery sounds",
+  "steam_build_id": "25890254"
 }
