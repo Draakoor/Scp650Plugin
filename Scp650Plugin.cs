@@ -21,8 +21,8 @@ namespace Scp650Plugin
     {
         public override string Name => "Scp650Plugin";
         public override string Prefix => "scp650";
-        public override Version Version => new Version(2, 2, 0);
-        public override Version RequiredExiledVersion => new Version(9, 15, 2);
+        public override Version Version => new Version(2, 2, 1);
+        public override Version RequiredExiledVersion => new Version(9, 15, 3);
         public override string Author => "Draakoor / original SCP-650 contributors";
         public static Scp650Plugin Instance;
 

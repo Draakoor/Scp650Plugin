@@ -2,7 +2,7 @@
 
 A stalking statue that changes pose and teleports when unobserved. It selects eligible human targets, reacts to SCP-173 blinks and can change target after a death. Defaults limit spawning to one statue.
 
-Updated for **SCP:SL 14.2.8 / EXILED 9.15.2 / LabAPI 1.1.7 / ProjectMER 2026.7.6.1**. [Download the release](https://github.com/Draakoor/Scp650Plugin/releases/tag/v2.2.0).
+Updated for **SCP:SL 14.2.9 / EXILED 9.15.3 / LabAPI 1.1.7 / ProjectMER 2026.7.6.1**. [Download the release](https://github.com/Draakoor/Scp650Plugin/releases/tag/v2.2.1).
 
 ## Installation
 
